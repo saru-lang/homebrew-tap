@@ -1,13 +1,14 @@
 class Saru < Formula
   desc "Programming language whose compiler proves what a program promises"
   homepage "https://github.com/saru-lang/saru"
-  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/saru-lang/saru/releases/download/v0.1.0/saru-0.1.0-macos-arm64.tar.gz"
-    sha256 "00207f013decda632e9cffd27f6f6e7eaf4429729619e196173a393287d6a119"
+    on_arm do
+      url "https://github.com/saru-lang/saru/releases/download/v0.1.0/saru-0.1.0-macos-arm64.tar.gz"
+      sha256 "00207f013decda632e9cffd27f6f6e7eaf4429729619e196173a393287d6a119"
+    end
   end
 
   on_linux do
