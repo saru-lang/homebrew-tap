@@ -6,19 +6,19 @@ class Jiku < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/saru-lang/jiku/releases/download/v0.4.4/jiku-0.4.4-macos-arm64.tar.gz"
-      sha256 "9d18987c13f1adf7664e6ad4efe12b366a3ac802828069ef7fdd53d29bc8ae41"
+      url "https://github.com/saru-lang/jiku/releases/download/v0.5.0/jiku-0.5.0-macos-arm64.tar.gz"
+      sha256 "3dba07a2243de5569ceb5a0863bae509f1d013dfad46d1051eb2df5943d7b457"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/saru-lang/jiku/releases/download/v0.4.4/jiku-0.4.4-linux-arm64.tar.gz"
-      sha256 "8c2daa4d9ef14d5a1658f895a9c5bb3ff227c4b8feb9d00e7737c7747ba478c3"
+      url "https://github.com/saru-lang/jiku/releases/download/v0.5.0/jiku-0.5.0-linux-arm64.tar.gz"
+      sha256 "fcfeae540bd46c717aea40bfcd467ff05edb7505af009add28e88363edec617f"
     end
     on_intel do
-      url "https://github.com/saru-lang/jiku/releases/download/v0.4.4/jiku-0.4.4-linux-x86-64.tar.gz"
-      sha256 "885303477db3c5b62195694e134fdc864a00c6479f80b3cd03ef0f1ebb8e68fa"
+      url "https://github.com/saru-lang/jiku/releases/download/v0.5.0/jiku-0.5.0-linux-x86-64.tar.gz"
+      sha256 "7dd844aa8e41c34084e6f9a1972c6e9d90da49a629f6fcc10671a6ee6170f35e"
     end
   end
 
