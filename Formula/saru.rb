@@ -6,19 +6,19 @@ class Saru < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/saru-lang/saru/releases/download/v0.8.2/saru-0.8.2-macos-arm64.tar.gz"
-      sha256 "23c3876cffc06a453e57b45181ada29d9dff35e838ae02711d1ef7a52d1afcdd"
+      url "https://github.com/saru-lang/saru/releases/download/v0.8.3/saru-0.8.3-macos-arm64.tar.gz"
+      sha256 "bc1fc60e74f2ebbf281db773921f8711b98a07c9a3eff20175e5a71b50033327"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/saru-lang/saru/releases/download/v0.8.2/saru-0.8.2-linux-arm64.tar.gz"
-      sha256 "4893e3c01813e85b2e3854122475844888dc626bd66b7c3f6491ff380df909c8"
+      url "https://github.com/saru-lang/saru/releases/download/v0.8.3/saru-0.8.3-linux-arm64.tar.gz"
+      sha256 "ffe8ac1b2bdea8672f2e769281d7db80dc6d1912d8a927bc1503030a9223a1c1"
     end
     on_intel do
-      url "https://github.com/saru-lang/saru/releases/download/v0.8.2/saru-0.8.2-linux-x86-64.tar.gz"
-      sha256 "127878d10ec27fea20e347a59c3e1bbff16b5a833f4b57f1d286440124d07f7e"
+      url "https://github.com/saru-lang/saru/releases/download/v0.8.3/saru-0.8.3-linux-x86-64.tar.gz"
+      sha256 "b44a6f84e26bc3177b78c58623fc52f1af8e85879b4914d9bccecb09c9ad6b0d"
     end
   end
 
